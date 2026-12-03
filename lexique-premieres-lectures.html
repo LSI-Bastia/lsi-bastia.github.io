@@ -71,4 +71,157 @@ main section p:not(.commitment):not(.motto),main .welcome p:not(.commitment):not
 .library-page .study .footnote-ref{scroll-margin-top:130px}
 @media(max-width:600px){.library-page main{padding:20px 15px;margin:0 12px 30px}.library-page .hero .seal{width:95px}.library-page .study table{min-width:530px}.library-page .study h1,.library-page .study h2{line-height:1.25}.library-page .catalogue{grid-template-columns:1fr}}
 </style>
-</head><body class="history-page library-page"><header><nav aria-label="Navigation principale"><a href="index.html#accueil">Accueil</a><a href="index.html#loge">Notre projet</a><a href="index.html#imhotep">Imhotep</a><a href="index.html#rite">Notre rite</a><a href="index.html#valeurs">Nos valeurs</a><a href="index.html#devenir">Devenir franc-maçon</a><a href="index.html#faq">Questions fréquentes</a><a href="index.html#contact">Contact</a><a href="maison-de-vie.html" aria-current="location">La Maison de Vie</a></nav></header><div class="hero"><img alt="Sceau du Souffle d’Imhotep" class="seal" src="assets/sceau.png"/><div class="eyebrow">Le Souffle d’Imhotep · Orient de Bastia</div><h1 id="titre-fonds-transmission">Le lexique des premières lectures</h1><p>Collection de la Maison de Vie</p><div class="frise"></div></div><main><div class="actions"><a class="history-link" href="maison-de-vie.html">← Retour à La Maison de Vie</a><a class="history-link" href="documents/Marque_page_Lexique_Maison_de_Vie.pdf" download>Télécharger le marque-page PDF</a></div><article class="study"><section><p>Six mots pour aborder les textes de La Maison de Vie. Les définitions concernent leur emploi maçonnique ou historique dans la bibliothèque.</p><dl><dt><strong id="profane" class="search-hit">Profane</strong></dt><dd style="margin:4px 0 16px" id="profane-definition" class="search-hit">Dans le vocabulaire maçonnique, personne qui n’a pas été initiée à la franc-maçonnerie. Le mot ne porte aucun jugement sur ses connaissances, ses convictions ou sa valeur.</dd><dt><strong id="temple" class="search-hit">Temple</strong></dt><dd style="margin:4px 0 16px" id="temple-definition" class="search-hit">Lieu où une loge se réunit pour ses travaux. Le mot désigne ici un espace aménagé pour les réunions maçonniques. Il peut aussi désigner, dans un récit symbolique, le Temple de Salomon.</dd><dt><strong id="symbole" class="search-hit">Symbole</strong></dt><dd style="margin:4px 0 16px" id="symbole-definition" class="search-hit">Objet, image ou geste qui invite à réfléchir au-delà de son usage immédiat. L’équerre, outil du bâtisseur, peut par exemple évoquer la droiture. Une même figure peut susciter plusieurs lectures.</dd><dt><strong id="rituel" class="search-hit">Rituel</strong></dt><dd style="margin:4px 0 16px" id="rituel-definition" class="search-hit">Ensemble de paroles, de gestes et de règles qui structurent une cérémonie ou une réunion. Le rite désigne un cadre plus large qui réunit des rituels et des usages.</dd><dt><strong id="filiation" class="search-hit">Filiation</strong></dt><dd style="margin:4px 0 16px" id="filiation-definition" class="search-hit">Lien de transmission revendiqué ou documenté entre des personnes, des loges ou des organisations. Pour établir une filiation historique, il faut retracer les étapes à l’aide de sources. Une ressemblance peut donner une piste.</dd><dt><strong id="obedience" class="search-hit">Obédience</strong></dt><dd style="margin:4px 0 16px" id="obedience-definition" class="search-hit">Organisation qui regroupe des loges et règle leur fonctionnement commun selon ses statuts. La loge est le groupe local. Plusieurs obédiences peuvent pratiquer le même rite.</dd></dl></section><section><h2>Pour poursuivre la lecture</h2><ul><li><a href="fonds-transmission.html#nature-transmission">Qu’est-ce que la transmission initiatique ?</a></li><li><a href="fonds-transmission.html#ordre-obediences">Ordre, obédiences, rite et loge</a></li><li><a href="patente-morin.html">Que prouve une patente maçonnique ?</a></li><li><a href="sphinx-filiation.html">Une même image prouve-t-elle une filiation ?</a></li></ul><h2>Repères consultés</h2><ul><li><a href="https://mbfm.be/wp/wp-content/uploads/2018/09/LivretWEB.pdf#page=23">Musée belge de la franc-maçonnerie, abécédaire</a></li><li><a href="https://www.larousse.fr/encyclopedie/divers/wd/53460">Encyclopédie Larousse, article « Franc-maçonnerie »</a></li></ul></section></article></main><footer>Le Souffle d’Imhotep · Projet de loge</footer><script>(()=>{const h=document.querySelector('header');const measure=()=>document.documentElement.style.setProperty('--nav-height',(h.offsetHeight+12)+'px');measure();if(window.ResizeObserver)new ResizeObserver(measure).observe(h);else window.addEventListener('resize',measure);const links=[...document.querySelectorAll('nav a[href^="#"]')];const update=()=>{let active=links[0];for(const a of links){const e=document.getElementById(a.hash.slice(1));if(e&&e.getBoundingClientRect().top<=h.offsetHeight+45)active=a;}for(const a of links){if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}};window.addEventListener('scroll',update,{passive:true});update();})();</script></body></html>
+<style>
+.lexique-recherche{margin:1rem 0 2rem;padding:clamp(.85rem,3vw,1.3rem);background:#f5ead3;border:1px solid #aa8a50;border-radius:.5rem;color:#172d40}
+.lexique-recherche label{display:block;font-weight:bold;margin-bottom:.3rem}
+.lexique-saisie{display:flex;flex-wrap:wrap;gap:.45rem}
+.lexique-saisie input{flex:1 1 13rem;min-width:0;padding:.58rem;border:1px solid #8a795c;border-radius:.25rem;font:inherit;color:#172d40;background:#fffdf6}
+.lexique-recherche button{min-height:44px;padding:.35rem .65rem;background:#142b3e;color:#f5ead3;border:1px solid #142b3e;border-radius:.25rem;font:inherit;cursor:pointer}
+.lexique-alphabet{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:.3rem;margin-top:.85rem}
+.lexique-alphabet button{padding:.2rem;background:#fffdf6;color:#172d40;border-color:#aa8a50}
+.lexique-alphabet button[aria-pressed="true"],.lexique-alphabet button:hover{background:#142b3e;color:#f5ead3}
+.lexique-recherche :focus-visible{outline:2px solid #80561a;outline-offset:2px}
+.lexique-extrait{display:block;color:#35475a}
+.lexique-statut:empty{display:none}
+.lexique-recherche h3{margin:.65rem 0 .25rem}
+#lexique-definitions [id]{scroll-margin-top:.5rem}
+#lexique-definitions :target{background:#f0d7a4;color:#172d40}
+</style></head><body class="history-page library-page"><header><nav aria-label="Navigation principale"><a href="index.html#accueil">Accueil</a><a href="index.html#loge">Notre projet</a><a href="index.html#imhotep">Imhotep</a><a href="index.html#rite">Notre rite</a><a href="index.html#valeurs">Nos valeurs</a><a href="index.html#devenir">Devenir franc-maçon</a><a href="index.html#faq">Questions fréquentes</a><a href="index.html#contact">Contact</a><a href="maison-de-vie.html" aria-current="location">La Maison de Vie</a></nav></header><div class="hero"><img alt="Sceau du Souffle d’Imhotep" class="seal" src="assets/sceau.png"/><div class="eyebrow">Le Souffle d’Imhotep · Orient de Bastia</div><h1 id="titre-fonds-transmission">Le lexique des premières lectures</h1><p>Collection de la Maison de Vie</p><div class="frise"></div></div><main><div class="actions"><a class="history-link" href="maison-de-vie.html">← Retour à La Maison de Vie</a><a class="history-link" href="documents/Marque_page_Lexique_Maison_de_Vie.pdf" download>Télécharger le marque-page PDF</a></div><article class="study"><section><p>Six mots pour aborder les textes de La Maison de Vie. Les définitions concernent leur emploi maçonnique ou historique dans la bibliothèque.</p><form id="lexique-recherche" class="lexique-recherche" hidden>
+<label for="lexique-terme">Chercher un mot ou une expression</label>
+<div class="lexique-saisie"><input type="search" id="lexique-terme" placeholder="Par exemple : obé… ou nombre d’or" autocomplete="off"><button type="submit">Rechercher</button></div>
+<div id="lexique-alphabet" class="lexique-alphabet" role="group" aria-label="Parcourir par lettre"><button type="button" aria-label="A comme…" aria-pressed="false">A</button><button type="button" aria-label="B comme…" aria-pressed="false">B</button><button type="button" aria-label="C comme…" aria-pressed="false">C</button><button type="button" aria-label="D comme…" aria-pressed="false">D</button><button type="button" aria-label="E comme…" aria-pressed="false">E</button><button type="button" aria-label="F comme…" aria-pressed="false">F</button><button type="button" aria-label="G comme…" aria-pressed="false">G</button><button type="button" aria-label="H comme…" aria-pressed="false">H</button><button type="button" aria-label="I comme…" aria-pressed="false">I</button><button type="button" aria-label="J comme…" aria-pressed="false">J</button><button type="button" aria-label="K comme…" aria-pressed="false">K</button><button type="button" aria-label="L comme…" aria-pressed="false">L</button><button type="button" aria-label="M comme…" aria-pressed="false">M</button><button type="button" aria-label="N comme…" aria-pressed="false">N</button><button type="button" aria-label="O comme…" aria-pressed="false">O</button><button type="button" aria-label="P comme…" aria-pressed="false">P</button><button type="button" aria-label="Q comme…" aria-pressed="false">Q</button><button type="button" aria-label="R comme…" aria-pressed="false">R</button><button type="button" aria-label="S comme…" aria-pressed="false">S</button><button type="button" aria-label="T comme…" aria-pressed="false">T</button><button type="button" aria-label="U comme…" aria-pressed="false">U</button><button type="button" aria-label="V comme…" aria-pressed="false">V</button><button type="button" aria-label="W comme…" aria-pressed="false">W</button><button type="button" aria-label="X comme…" aria-pressed="false">X</button><button type="button" aria-label="Y comme…" aria-pressed="false">Y</button><button type="button" aria-label="Z comme…" aria-pressed="false">Z</button></div>
+<p id="lexique-statut" class="lexique-statut" role="status"></p>
+<div id="lexique-resultats"></div>
+</form>
+<h2>Les définitions</h2><dl id="lexique-definitions"><dt><strong id="filiation" class="search-hit">Filiation</strong></dt><dd style="margin:4px 0 16px" id="filiation-definition" class="search-hit">Lien de transmission revendiqué ou documenté entre des personnes, des loges ou des organisations. Pour établir une filiation historique, il faut retracer les étapes à l’aide de sources. Une ressemblance peut donner une piste.</dd><dt><strong id="obedience" class="search-hit">Obédience</strong></dt><dd style="margin:4px 0 16px" id="obedience-definition" class="search-hit">Organisation qui regroupe des loges et règle leur fonctionnement commun selon ses statuts. La loge est le groupe local. Plusieurs obédiences peuvent pratiquer le même rite.</dd><dt><strong id="profane" class="search-hit">Profane</strong></dt><dd style="margin:4px 0 16px" id="profane-definition" class="search-hit">Dans le vocabulaire maçonnique, personne qui n’a pas été initiée à la franc-maçonnerie. Le mot ne porte aucun jugement sur ses connaissances, ses convictions ou sa valeur.</dd><dt><strong id="rituel" class="search-hit">Rituel</strong></dt><dd style="margin:4px 0 16px" id="rituel-definition" class="search-hit">Ensemble de paroles, de gestes et de règles qui structurent une cérémonie ou une réunion. Le rite désigne un cadre plus large qui réunit des rituels et des usages.</dd><dt><strong id="symbole" class="search-hit">Symbole</strong></dt><dd style="margin:4px 0 16px" id="symbole-definition" class="search-hit">Objet, image ou geste qui invite à réfléchir au-delà de son usage immédiat. L’équerre, outil du bâtisseur, peut par exemple évoquer la droiture. Une même figure peut susciter plusieurs lectures.</dd><dt><strong id="temple" class="search-hit">Temple</strong></dt><dd style="margin:4px 0 16px" id="temple-definition" class="search-hit">Lieu où une loge se réunit pour ses travaux. Le mot désigne ici un espace aménagé pour les réunions maçonniques. Il peut aussi désigner, dans un récit symbolique, le Temple de Salomon.</dd></dl></section><section><h2>Pour poursuivre la lecture</h2><ul><li><a href="fonds-transmission.html#nature-transmission">Qu’est-ce que la transmission initiatique ?</a></li><li><a href="fonds-transmission.html#ordre-obediences">Ordre, obédiences, rite et loge</a></li><li><a href="patente-morin.html">Que prouve une patente maçonnique ?</a></li><li><a href="sphinx-filiation.html">Une même image prouve-t-elle une filiation ?</a></li></ul><h2>Repères consultés</h2><ul><li><a href="https://mbfm.be/wp/wp-content/uploads/2018/09/LivretWEB.pdf#page=23">Musée belge de la franc-maçonnerie, abécédaire</a></li><li><a href="https://www.larousse.fr/encyclopedie/divers/wd/53460">Encyclopédie Larousse, article « Franc-maçonnerie »</a></li></ul></section></article></main><footer>Le Souffle d’Imhotep · Projet de loge</footer><script>(()=>{const h=document.querySelector('header');const measure=()=>document.documentElement.style.setProperty('--nav-height',(h.offsetHeight+12)+'px');measure();if(window.ResizeObserver)new ResizeObserver(measure).observe(h);else window.addEventListener('resize',measure);const links=[...document.querySelectorAll('nav a[href^="#"]')];const update=()=>{let active=links[0];for(const a of links){const e=document.getElementById(a.hash.slice(1));if(e&&e.getBoundingClientRect().top<=h.offsetHeight+45)active=a;}for(const a of links){if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}};window.addEventListener('scroll',update,{passive:true});update();})();</script><script src="assets/search-index.js"></script><script>
+(() => {
+  'use strict';
+  const form = document.getElementById('lexique-recherche');
+  const input = document.getElementById('lexique-terme');
+  const alphabet = document.getElementById('lexique-alphabet');
+  const status = document.getElementById('lexique-statut');
+  const results = document.getElementById('lexique-resultats');
+  const normaliser = valeur => valeur.normalize('NFD')
+    .replace(/\p{M}/gu, '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+  const termes = [...document.querySelectorAll('#lexique-definitions dt strong')].map(element => ({
+    label: element.textContent.trim(),
+    url: '#' + element.id,
+    cle: normaliser(element.textContent)
+  }));
+
+  const corpus = (window.MDV_INDEX || [])
+    .filter(passage => !passage.u.startsWith('lexique-premieres-lectures.html#'))
+    .map(passage => ({
+      ...passage,
+      titre: normaliser(passage.h),
+      texte: normaliser(passage.t)
+    }));
+
+  const boutons = [...alphabet.querySelectorAll('button')];
+
+  function extrait(texte, requete) {
+    const mots = [...texte.matchAll(/[\p{L}\p{N}][\p{L}\p{M}\p{N}]*/gu)];
+    const morceaux = requete.split(' ');
+    const position = mots.findIndex((mot, index) => morceaux.every((morceau, decalage) => {
+      const candidat = normaliser(mots[index + decalage]?.[0] || '');
+      return decalage === morceaux.length - 1
+        ? candidat.startsWith(morceau)
+        : candidat === morceau;
+    }));
+    if (position < 0) return '';
+    const finMot = mots[position + morceaux.length - 1];
+    const debut = mots[Math.max(0, position - 5)].index;
+    const fin = Math.min(texte.length, finMot.index + finMot[0].length + 60);
+    return (debut ? '… ' : '') + texte.slice(debut, fin).trim() + (fin < texte.length ? '…' : '');
+  }
+
+  function lister(titre, liens) {
+    if (!liens.length) return;
+    const heading = document.createElement('h3');
+    heading.textContent = titre;
+    const liste = document.createElement('ul');
+    for (const lien of liens) {
+      const item = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = lien.url;
+      a.textContent = lien.label;
+      item.append(a);
+      if (lien.document) item.append(' — ' + lien.document);
+      if (lien.extrait) {
+        const detail = document.createElement('small');
+        detail.className = 'lexique-extrait';
+        detail.textContent = lien.extrait;
+        item.append(detail);
+      }
+      liste.append(item);
+    }
+    results.append(heading, liste);
+  }
+
+  function rechercher() {
+    const requete = normaliser(input.value);
+    for (const bouton of boutons) {
+      bouton.setAttribute('aria-pressed', String(requete.startsWith(bouton.textContent.toLowerCase())));
+    }
+    results.replaceChildren();
+    if (!requete) {
+      status.textContent = '';
+      return;
+    }
+
+    const definitions = termes.filter(terme => terme.cle.startsWith(requete));
+    const expression = ' ' + requete;
+    const passages = [];
+    const vus = new Set();
+
+    // Les titres démarrant par la saisie passent avant les occurrences dans le texte.
+    const correspondances = [
+      corpus.filter(passage => passage.titre.startsWith(requete)),
+      requete.length < 2 ? [] : corpus.filter(passage =>
+        (' ' + passage.titre).includes(expression) || (' ' + passage.texte).includes(expression))
+    ];
+
+    for (const groupe of correspondances) {
+      for (const passage of groupe) {
+        const cle = passage.d + '|' + passage.h;
+        if (vus.has(cle)) continue;
+        vus.add(cle);
+        passages.push({ label: passage.h, url: passage.u, document: passage.d,
+          extrait: requete.length < 2 ? '' : extrait(passage.t, requete) });
+        if (passages.length === 8) break;
+      }
+      if (passages.length === 8) break;
+    }
+
+    if (!definitions.length && !passages.length) {
+      status.textContent = corpus.length
+        ? 'Aucune suggestion. Essayez un début de mot ou une expression plus courte.'
+        : 'Aucune définition correspondante. La recherche dans les études est indisponible.';
+      return;
+    }
+
+    const total = definitions.length + passages.length;
+    status.textContent = total + (total === 1 ? ' suggestion affichée.' : ' suggestions affichées.');
+    lister('Définitions du lexique', definitions);
+    lister('Passages dans La Maison de Vie', passages);
+  }
+
+  for (const bouton of boutons) {
+    bouton.addEventListener('click', () => {
+      input.value = bouton.textContent.toLowerCase();
+      rechercher();
+      input.focus();
+    });
+  }
+  input.addEventListener('input', rechercher);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    rechercher();
+    results.querySelector('a')?.focus();
+  });
+  form.hidden = false;
+  rechercher();
+})();
+</script></body></html>
