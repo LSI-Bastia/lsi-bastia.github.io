@@ -71,6 +71,15 @@ main section p:not(.commitment):not(.motto),main .welcome p:not(.commitment):not
 .library-page .study .footnote-ref{scroll-margin-top:130px}
 @media(max-width:600px){.library-page main{padding:20px 15px;margin:0 12px 30px}.library-page .hero .seal{width:95px}.library-page .study table{min-width:530px}.library-page .study h1,.library-page .study h2{line-height:1.25}.library-page .catalogue{grid-template-columns:1fr}}
 </style>
+<style>main #footnotes ol>li::marker,main li[id^="ref-"]::marker{font-weight:bold;color:#765122}</style>
+<style>
+/* Renvois bibliographiques */
+main a.mdv-ref,main a.footnote-ref,main a.source-note,main sup a[href^="#ref-"],main .mdv-note-number{display:inline;padding:.04em .22em;background:#f4dfaa;color:#59360b;border-radius:.2em;font-weight:700;text-decoration:underline;text-underline-offset:.14em}
+main a.mdv-ref:hover,main a.footnote-ref:hover,main a.source-note:hover,main sup a[href^="#ref-"]:hover{background:#765122;color:#fff7e7}
+main a.mdv-ref:focus-visible,main a.footnote-ref:focus-visible,main a.source-note:focus-visible,main sup a[href^="#ref-"]:focus-visible{outline:2px solid #765122;outline-offset:3px}
+main [id^="fn"]:target,main [id^="ref-"]:target,main .mdv-note:target{outline:2px solid #9a753a;outline-offset:3px;background:#fff0c8;color:#182a3b}
+main [id^="fn"],main [id^="ref-"],main .mdv-note{scroll-margin-top:.45rem}
+</style>
 </head><body class="history-page library-page"><header><nav aria-label="Navigation principale"><a href="index.html#accueil">Accueil</a><a href="index.html#loge">Notre projet</a><a href="index.html#imhotep">Imhotep</a><a href="index.html#rite">Notre rite</a><a href="index.html#valeurs">Nos valeurs</a><a href="index.html#devenir">Devenir franc-maçon</a><a href="index.html#faq">Questions fréquentes</a><a href="index.html#contact">Contact</a><a href="maison-de-vie.html" aria-current="location">La Maison de Vie</a></nav></header><div class="hero"><img alt="Sceau du Souffle d’Imhotep" class="seal" src="assets/sceau.png"/><div class="eyebrow">Le Souffle d’Imhotep · Orient de Bastia</div><h1>Fraternité et humanisme</h1><p>De la conviction à l’action · version 1.0</p><div class="frise"></div></div><main><div class="actions"><a class="history-link" href="fonds-fraternite.html">← Retour au fonds</a><a class="history-link" href="documents/Fraternite_et_humanisme.docx" download>Télécharger le Word</a></div><article class="study"><section id="sommaire"><h1>Sommaire</h1><ul><li><a href="#avant-propos">Avant-propos</a></li><li><a href="#i.-les-fondements-dune-relation-humaine">I. Les fondements d’une relation humaine</a></li><li><a href="#ii.-la-fraternit%C3%A9-mise-en-pratique">II. La fraternité mise en pratique</a></li><li><a href="#iii.-vivre-ensemble-dans-la-diff%C3%A9rence">III. Vivre ensemble dans la différence</a></li><li><a href="#iv.-justice-transmission-et-responsabilit%C3%A9-collective">IV. Justice, transmission et responsabilité collective</a></li><li><a href="#v.-atelier-de-r%C3%A9flexion-fraternelle">V. Atelier de réflexion fraternelle</a></li><li><a href="#vi.-textes-de-r%C3%A9f%C3%A9rence-et-bibliographie">VI. Textes de référence et bibliographie</a></li><li><a href="#conclusion">Conclusion</a></li></ul></section><section id="avant-propos" class="level1">
 <h1 id="mdv-passage-1" class="search-hit">Avant-propos</h1>
 <p id="mdv-passage-2" class="search-hit">Il est facile de prononcer le mot fraternité. Il est plus difficile
@@ -541,11 +550,11 @@ français</a>. Texte de référence directement accessible.</li>
 Égalité, Fraternité</a>. Présentation historique de la devise ; à
 compléter par les archives révolutionnaires et constitutionnelles.</li>
 <li id="mdv-passage-132" class="search-hit"><strong>Conseil constitutionnel</strong>, décision 2018-717/718 QPC
-du 6 juillet 2018, <a href="https://qpc360.conseil-constitutionnel.fr/2018-07-06/decision-2018-717718-qpc-6-juillet-2018">texte
+du 6 juillet 2018, <a href="https://www.conseil-constitutionnel.fr/decision/2018/2018717_718QPC.htm">texte
 officiel</a>. Pour le jalon constitutionnel du principe de fraternité,
 non pour un conseil juridique individuel.</li>
 <li id="mdv-passage-133" class="search-hit"><strong>UNESCO</strong>, <em>Déclaration de principes sur la
-tolérance</em>, 1995, <a href="https://www.unesco.org/fr/legal-affairs/declaration-principles-tolerance">texte
+tolérance</em>, 1995, <a href="https://digitallibrary.un.org/nanna/record/219288/files/A_51_201-FR.pdf?registerDownload=1&amp;version=1&amp;withMetadata=0&amp;withWatermark=0#page=5">texte
 français</a>.</li>
 <li id="mdv-passage-134" class="search-hit"><strong>Comité international de la Croix-Rouge</strong>, <a href="https://www.icrc.org/fr/nos-principes-fondamentaux">Nos Principes
 fondamentaux</a>. Présentation du cadre humanitaire spécifique au
@@ -609,7 +618,7 @@ section 2.2</a>.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩�
 universelle des droits de l’homme</a>, articles 1 et 2.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn4" class="search-hit"><p id="mdv-passage-156" class="search-hit">Présidence de la République, <a href="https://www.elysee.fr/la-presidence/liberte-egalite-fraternite">Liberté,
 Égalité, Fraternité</a>.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5" class="search-hit"><p id="mdv-passage-158" class="search-hit">Conseil constitutionnel, <a href="https://qpc360.conseil-constitutionnel.fr/2018-07-06/decision-2018-717718-qpc-6-juillet-2018">décision
+<li id="fn5" class="search-hit"><p id="mdv-passage-158" class="search-hit">Conseil constitutionnel, <a href="https://www.conseil-constitutionnel.fr/decision/2018/2018717_718QPC.htm">décision
 2018-717/718 QPC, 6 juillet 2018</a>, principe de fraternité, notamment
 § 7–8.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn6" class="search-hit"><p id="mdv-passage-160" class="search-hit">Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/entries/solidarity/">Solidarity in
@@ -620,7 +629,7 @@ fondamentaux</a>.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩
 4.2</a>, réflexion sur Simone Weil et l’éthique de l’attention.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn9" class="search-hit"><p id="mdv-passage-166" class="search-hit">Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/entries/toleration/">Toleration</a>,
 introduction et débats.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn10" class="search-hit"><p id="mdv-passage-168" class="search-hit">UNESCO, <a href="https://www.unesco.org/fr/legal-affairs/declaration-principles-tolerance">Déclaration
+<li id="fn10" class="search-hit"><p id="mdv-passage-168" class="search-hit">UNESCO, <a href="https://digitallibrary.un.org/nanna/record/219288/files/A_51_201-FR.pdf?registerDownload=1&amp;version=1&amp;withMetadata=0&amp;withWatermark=0#page=5">Déclaration
 de principes sur la tolérance, 1995</a>.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn11" class="search-hit"><p id="mdv-passage-170" class="search-hit">Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/entries/forgiveness/">Forgiveness</a> ;
 <a href="https://plato.stanford.edu/entries/reconciliation/">Reconciliation,
