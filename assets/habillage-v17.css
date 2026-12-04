@@ -70,3 +70,15 @@ body.history-page > main {
   color:#172d40;
 }
 body.history-page > footer { background:#0b192c;color:#f3d49a; }
+
+/* Aligne les liens et les cartouches sur le bandeau de l’accueil. */
+body.history-page > header nav {
+  align-items:center;
+}
+body.history-page > header nav .nav-maison-vie {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+}
+
