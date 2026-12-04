@@ -1,0 +1,12 @@
+---
+layout: carnets
+---
+<p><a href="{{ '/blog/' | relative_url }}">← Tous les articles</a></p>
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+  {{ content }}
+  {% if page.document and page.document != empty %}
+    <p><a href="{{ page.document | relative_url | escape }}">Ouvrir le document joint</a></p>
+  {% endif %}
+</article>

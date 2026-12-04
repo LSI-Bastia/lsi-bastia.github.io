@@ -1,0 +1,13 @@
+---
+layout: carnets
+title: Les Carnets du Souffle
+---
+<h1>Les Carnets du Souffle</h1>
+{% assign billets = site.billets | sort: 'date' | reverse %}
+{% for billet in billets %}
+<article>
+  <h2><a href="{{ billet.url | relative_url }}">{{ billet.title | escape }}</a></h2>
+  <p><time datetime="{{ billet.date | date: '%Y-%m-%d' }}">{{ billet.date | date: '%d/%m/%Y' }}</time></p>
+  {% if billet.resume and billet.resume != empty %}<p>{{ billet.resume | escape }}</p>{% endif %}
+</article>
+{% endfor %}

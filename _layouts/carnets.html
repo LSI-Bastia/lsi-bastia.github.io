@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ page.title | escape }} · Le Souffle d’Imhotep</title>
+  <style>
+  *{box-sizing:border-box}
+  body{min-height:100vh;margin:0;color:#172d40;background:linear-gradient(180deg,#f3e5c72b,#e7d5ae80 45%,#30495b 78%,#0b192c),url("{{ '/assets/pierre-accueil.webp' | relative_url }}") center/cover fixed,#f3e5c7;font:1.13rem/1.65 Georgia,serif}
+  header,main{max-width:48rem;margin:auto;padding:1rem clamp(1rem,5vw,3rem)}
+  header a+a{margin-left:1rem}
+  main{margin:0 auto 4rem;padding-block:2rem;background:#fff2d8e8}
+  h1,h2{line-height:1.15}
+  a{color:#193c58;text-underline-offset:.2em}
+  article+article{border-top:1px solid #aa8a50}
+  article img{max-width:100%;height:auto}
+  </style>
+</head>
+<body>
+  <header><nav aria-label="Navigation"><a href="{{ '/' | relative_url }}">Accueil LSI</a><a href="{{ '/maison-de-vie.html' | relative_url }}">La Maison de Vie</a></nav></header>
+  <main>{{ content }}</main>
+</body>
+</html>

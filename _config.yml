@@ -1,0 +1,10 @@
+collections:
+  billets:
+    output: true
+    permalink: /blog/:name/
+defaults:
+  - scope:
+      path: ""
+      type: billets
+    values:
+      layout: billet
