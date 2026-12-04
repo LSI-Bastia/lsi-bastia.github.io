@@ -1,0 +1,30 @@
+media:
+  input: blog/documents
+  output: /blog/documents
+content:
+  - name: billets
+    label: Articles du blog
+    type: collection
+    path: _billets
+    filename: "{year}-{month}-{day}-{primary}.md"
+    subfolders: false
+    create:
+      label: Nouvel article
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: resume
+        label: Résumé
+        type: text
+      - name: body
+        label: Article
+        type: rich-text
+      - name: document
+        label: Document à joindre
+        type: file
