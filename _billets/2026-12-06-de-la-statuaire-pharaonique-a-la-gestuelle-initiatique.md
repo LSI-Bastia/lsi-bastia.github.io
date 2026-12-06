@@ -12,3 +12,5 @@ resume: >
   avec laquelle nous avançons.
 document: /blog/documents/Du pied gauche au pied droit.pdf
 ---
+
+Pour approfondir cette étude, consulte la [notice documentaire de la Maison de Vie](/fonds-egypte.html#statuaire-marche) et ses [repères bibliographiques](/catalogue-sources.html#sources-statuaire).
