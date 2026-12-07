@@ -1,0 +1,13 @@
+/* LSI — décor réversible, sans modification des contenus. */
+body { position:relative; isolation:isolate; }
+body::before {
+  content:""; position:absolute; inset:65% 0 0; z-index:-1;
+  pointer-events:none;
+  background:#0b192c url(frises-temple.webp) center top / 100% auto repeat-y;
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 55%);
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 55%);
+}
+@media (max-width: 1050px) {
+  body::before { background-image:url(pierre-bleu-nuit.webp); background-size:cover; }
+}
+@media print { body::before { display:none; } }

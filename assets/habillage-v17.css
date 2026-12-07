@@ -1,3 +1,4 @@
+@import url("decor-temple.css");
 /* Habillage des pages de lecture de la V17. */
 body.history-page {
   --pierre:radial-gradient(ellipse at 21% 0%,#fff9e477 0%,#fff2cd31 40%,transparent 73%) top center / 100% 100% no-repeat,linear-gradient(100deg,#faefd538,#fff8e58f),url(pierre-accueil.webp) center 62%/cover,#f3e5c7;
