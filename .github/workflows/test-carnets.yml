@@ -1,0 +1,29 @@
+name: Test de compilation des Carnets
+
+on:
+  push:
+    branches:
+      - test-carnets
+
+permissions:
+  contents: read
+
+jobs:
+  compilation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer les fichiers
+        uses: actions/checkout@v4
+
+      - name: Compiler le site Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Conserver le site compile
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-test-carnets
+          path: ./_site
