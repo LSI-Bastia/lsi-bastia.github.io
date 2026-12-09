@@ -19,6 +19,27 @@ content:
         label: Date
         type: date
         required: true
+      - name: categorie_carnet
+        label: Collection
+        type: select
+        required: true
+        options:
+          values:
+            - label: De la sagesse des anciens à la lumière initiatique
+              value: egypte
+            - label: Les chemins de l’être
+              value: etre
+            - label: Des symboles et des rites
+              value: rites
+            - label: Regards profanes, résonances initiatiques
+              value: regards
+            - label: Les Pensées du Souffle
+              value: pensees
+            - label: Au fil du Souffle
+              value: vie
+      - name: keywords
+        label: Mots-clés
+        type: string
       - name: resume
         label: Résumé
         type: text

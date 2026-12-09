@@ -7,4 +7,5 @@ resume: >-
   poursuivre notre chemin intérieur ? Une réflexion sur le renoncement, la
   remise en question et la renaissance initiatique.
 document: /blog/documents/Osiris - les carnets.pdf
+categorie_carnet: egypte
 ---

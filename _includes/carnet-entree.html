@@ -1,0 +1,5 @@
+<article class="carnets-entree" data-search="{{ include.billet.title | append: ' ' | append: include.billet.resume | append: ' ' | append: include.billet.keywords | escape }}">
+<h3><a href="{{ include.billet.url | relative_url }}">{{ include.billet.title | escape }}</a></h3>
+<p><time datetime="{{ include.billet.date | date: '%Y-%m-%d' }}">{{ include.billet.date | date: '%d/%m/%Y' }}</time></p>
+{% if include.billet.resume and include.billet.resume != empty %}<p>{{ include.billet.resume | escape }}</p>{% endif %}
+</article>
