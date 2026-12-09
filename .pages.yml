@@ -19,7 +19,7 @@ content:
         label: Date
         type: date
         required: true
-      - name: collection
+      - name: categorie_carnet
         label: Collection
         type: select
         required: true
