@@ -7,5 +7,5 @@ resume: >-
   contradictions, notre rapport à l’adversité et la maîtrise des forces qui nous
   habitent.
 document: /blog/documents/Seth - les carnets.pdf
-collection: egypte
+categorie_carnet: egypte
 ---

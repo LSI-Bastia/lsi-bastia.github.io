@@ -4,7 +4,7 @@ date: 2026-12-04
 resume: >-
   Une lecture, une question, un document qui mérite d’être connu ? Les Carnets
   du Souffle s’enrichissent aussi de ce que vous avez envie de partager.
-collection: vie
+categorie_carnet: vie
 ---
 On ouvre parfois un livre à cause d’une phrase entendue au détour d’une conversation. On retrouve un document oublié et on se dit qu’il pourrait intéresser d’autres personnes. C’est pour ces découvertes et ces échanges que nous avons ouvert Les Carnets du Souffle.
 
