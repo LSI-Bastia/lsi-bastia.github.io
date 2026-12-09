@@ -7,4 +7,5 @@ resume: >-
   égyptienne et réflexion maçonnique, une méditation sur la patience,
   l’introspection et la recherche de notre unité intérieure.
 document: /blog/documents/Isis, l'art de réunir ce qui est épars.pdf
+collection: egypte
 ---

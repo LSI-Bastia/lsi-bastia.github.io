@@ -8,4 +8,5 @@ resume: >
   Il est des textes qui nous touchent et dont la lecture continue de nous
   accompagner bien après que nous en ayons achevé les dernières lignes…
 document: /blog/documents/De la pierre à l’être.pdf
+collection: regards
 ---

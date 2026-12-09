@@ -7,4 +7,5 @@ resume: >-
   réflexion maçonnique, une méditation sur le discernement, la lucidité et notre
   capacité à regarder autrement les êtres qui nous entourent.
 document: /blog/documents/Horus - les carnets.pdf
+collection: egypte
 ---

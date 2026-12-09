@@ -2,13 +2,31 @@
 layout: carnets
 title: Les Carnets du Souffle
 ---
+<link rel="stylesheet" href="{{ '/assets/carnets.css' | relative_url }}">
 <h1>Les Carnets du Souffle</h1>
-<p><a href="/blog/2026-12-04-ce-lieu-est-aussi-fait-pour-vous/"><strong>Proposer une contribution →</strong></a></p>
+<p>Un espace de réflexion et de transmission.</p>
+<p><a href="{{ '/blog/2026-12-04-ce-lieu-est-aussi-fait-pour-vous/' | relative_url }}"><strong>Proposer une contribution →</strong></a></p>
 {% assign billets = site.billets | sort: 'date' | reverse %}
-{% for billet in billets %}
-<article>
-  <h2><a href="{{ billet.url | relative_url }}">{{ billet.title | escape }}</a></h2>
-  <p><time datetime="{{ billet.date | date: '%Y-%m-%d' }}">{{ billet.date | date: '%d/%m/%Y' }}</time></p>
-  {% if billet.resume and billet.resume != empty %}<p>{{ billet.resume | escape }}</p>{% endif %}
-</article>
+<label for="carnets-search">Rechercher dans les Carnets</label>
+<input id="carnets-search" type="search" placeholder="Titre, résumé, mot-clé…" hidden>
+<p id="carnets-result" role="status" hidden></p>
+<section id="sommaire"><h2>Sommaire thématique</h2>
+{% for groupe in site.data.carnets %}
+{% assign selection = billets | where: 'collection', groupe.id %}
+<details class="carnets-groupe" {% if forloop.first %}open{% endif %}>
+<summary><img src="{{ '/assets/carnets/' | append: groupe.id | append: '.svg' | relative_url }}" alt="" width="160" height="120"><span><strong>{{ groupe.titre | escape }}</strong><small>{{ groupe.description | escape }}</small><small class="compteur">{{ selection.size }} publication(s)</small></span></summary>
+<div class="carnets-liste">
+{% for billet in selection %}
+{% include carnet-entree.html billet=billet %}
+{% else %}<p>Cette collection s’enrichira prochainement.</p>{% endfor %}
+</div></details>
 {% endfor %}
+{% assign ids = site.data.carnets | map: 'id' %}
+{% assign nonclasses = 0 %}
+{% for billet in billets %}{% unless ids contains billet.collection %}{% assign nonclasses = nonclasses | plus: 1 %}{% endunless %}{% endfor %}
+{% if nonclasses > 0 %}<details class="carnets-groupe" open><summary>Autres publications ({{ nonclasses }})</summary><div class="carnets-liste">{% for billet in billets %}{% unless ids contains billet.collection %}{% include carnet-entree.html billet=billet %}{% endunless %}{% endfor %}</div></details>{% endif %}
+</section>
+<section id="chronologie"><h2>Dernières publications</h2>
+{% for billet in billets limit:5 %}{% include carnet-entree.html billet=billet %}{% endfor %}
+</section>
+<script src="{{ '/assets/carnets.js' | relative_url }}" defer></script>
