@@ -13,7 +13,7 @@ title: Les Carnets du Souffle
 <section id="sommaire"><h2>Sommaire thématique</h2>
 {% for groupe in site.data.carnets %}
 {% assign selection = billets | where: 'categorie_carnet', groupe.id %}
-<details class="carnets-groupe" {% if forloop.first %}open{% endif %}>
+<details class="carnets-groupe">
 <summary><img src="{{ '/assets/carnets/' | append: groupe.id | append: '.svg' | relative_url }}" alt="" width="160" height="120"><span><strong>{{ groupe.titre | escape }}</strong><small>{{ groupe.description | escape }}</small><small class="compteur">{{ selection.size }} publication(s)</small></span></summary>
 <div class="carnets-liste">
 {% for billet in selection %}
