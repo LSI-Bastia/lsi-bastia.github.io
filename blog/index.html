@@ -3,8 +3,24 @@ layout: carnets
 title: Les Carnets du Souffle
 ---
 <link rel="stylesheet" href="{{ '/assets/carnets.css' | relative_url }}">
+<style>
+.carnets-identite{text-align:center;padding:0 0 1.5rem;color:#172d40}
+.carnets-identite .seal{display:block;width:135px;height:auto;margin:0 auto 15px;filter:drop-shadow(0 8px 12px #392c2526)}
+.carnets-identite .eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+.carnets-identite h1{font-size:clamp(36px,6vw,68px);font-weight:normal;line-height:1.1;margin:20px 0}
+.carnets-identite p{margin:0}
+@media(max-width:600px){.carnets-identite .seal{width:95px}}
+
+#lsi-seal-v4{animation:lsiSealRevealV4 6s ease-in-out both !important;}
+@media (prefers-reduced-motion: reduce){#lsi-seal-v4{animation:none !important;clip-path:none !important;opacity:1 !important;}}
+@keyframes lsiSealRevealV4{0%{clip-path:circle(0% at 50% 50%);opacity:0}15%{opacity:1}100%{clip-path:circle(72% at 50% 50%);opacity:1}}
+</style>
+<div class="carnets-identite">
+<img class="seal" id="lsi-seal-v4" src="{{ '/assets/sceau.png' | relative_url }}" alt="Sceau du Souffle d’Imhotep" width="1254" height="1254">
+<div class="eyebrow">Le Souffle d’Imhotep · Orient de Bastia</div>
 <h1>Les Carnets du Souffle</h1>
 <p>Un espace de réflexion et de transmission.</p>
+</div>
 <p><a href="{{ '/blog/2026-12-04-ce-lieu-est-aussi-fait-pour-vous/' | relative_url }}"><strong>Proposer une contribution →</strong></a></p>
 {% assign billets = site.billets | sort: 'date' | reverse %}
 <label for="carnets-search">Rechercher dans les Carnets</label>
