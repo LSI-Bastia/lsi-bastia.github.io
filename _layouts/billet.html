@@ -2,11 +2,19 @@
 layout: carnets
 ---
 <p><a href="{{ '/blog/' | relative_url }}">← Tous les articles</a></p>
-<article>
+<article class="billet-detail">
+  {% assign collection_billet = site.data.carnets | where: "id", page.categorie_carnet | first %}
+  {% if collection_billet %}
+    <p class="billet-collection">{{ collection_billet.titre | escape }}</p>
+  {% endif %}
   <h1>{{ page.title | escape }}</h1>
   <p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+  {% assign resume_billet = page.resume | default: "" | strip %}
+  {% if resume_billet != empty %}
+    <p class="billet-resume">{{ resume_billet | escape | newline_to_br }}</p>
+  {% endif %}
   {{ content }}
   {% if page.document and page.document != empty %}
-    <p><a href="{{ page.document | relative_url | escape }}">Ouvrir le document joint</a></p>
+    <p><a class="billet-lecture" href="{{ page.document | relative_url | escape }}">Lire la publication</a></p>
   {% endif %}
 </article>
