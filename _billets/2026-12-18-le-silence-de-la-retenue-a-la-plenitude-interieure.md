@@ -11,6 +11,7 @@ resume: >-
   réflexion nous invite à découvrir une autre dimension du silence : celle d'une
   plénitude intérieure propice à l'écoute, au discernement et à l'émergence de
   nos pensées les plus profondes.
+document: /blog/documents/Le silence - les carnets.pdf
 ---
 Le silence — De la retenue à la plénitude intérieure
 
