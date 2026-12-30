@@ -1,5 +1,5 @@
 ---
-title: La force tranquille de l’humilité Être plutôt que paraître.
+title: La force tranquille de l’humilité - Être plutôt que paraître.
 date: 2026-12-19
 categorie_carnet: regards
 keywords: >-
