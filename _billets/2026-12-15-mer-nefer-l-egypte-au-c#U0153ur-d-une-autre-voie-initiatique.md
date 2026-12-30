@@ -15,5 +15,3 @@ resume: >-
   intelligence du cœur et richesse de nos différences.
 document: /blog/documents/Mer Nefer - les carnets.pdf
 ---
-
-Pour approfondir : [les neuf notices documentaires de la Maison de Vie](/mer-nefer.html).
